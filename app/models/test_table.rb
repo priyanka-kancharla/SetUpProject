@@ -1,0 +1,3 @@
+class TestTable < ApplicationRecord
+
+end
